@@ -1,0 +1,7 @@
+# Personal credentials - never upload these
+config.py
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
